@@ -1,2 +1,2 @@
 # NFL_Fantasy_QB_Prediction
-How accurate and effective are simple regressive models at predicting game to game and YoY NFL QB fantasy point?
+A simple personal project discussing NFL QB fantasy point predictions, like a less formal academic journal.
